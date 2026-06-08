@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Conference ticket generator</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Decorative background elements -->
+  <img src="./assets/images/pattern-squiggly-line-top.svg" class="bg-pattern pattern-top" alt="">
+  <img src="./assets/images/pattern-squiggly-line-bottom-desktop.svg" class="bg-pattern pattern-bottom desktop-only" alt="">
+  <img src="./assets/images/pattern-squiggly-line-bottom-mobile-tablet.svg" class="bg-pattern pattern-bottom mobile-only" alt="">
+  <img src="./assets/images/pattern-lines.svg" class="bg-pattern pattern-lines" alt="">
+
+  <main class="container">
+    <header class="header">
+      <img src="./assets/images/logo-full.svg" alt="Coding Conf Logo">
+    </header>
+
+    <!-- Form Section -->
+    <section id="form-section" class="form-section active">
+      <div class="headlines">
+        <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+        <p>Secure your spot at next year's biggest coding conference.</p>
+      </div>
+
+      <form id="ticket-form" novalidate>
+        <div class="form-group avatar-group">
+          <label id="avatar-label">Upload Avatar</label>
+          <div class="avatar-upload-area" id="drop-zone" tabindex="0" aria-describedby="avatar-hint">
+            <input type="file" id="avatar" name="avatar" accept="image/png, image/jpeg" class="visually-hidden" aria-labelledby="avatar-label">
+            <div class="upload-content" id="upload-content">
+              <div class="upload-icon-container">
+                <img src="./assets/images/icon-upload.svg" alt="Upload Icon">
+              </div>
+              <p>Drag and drop or click to upload</p>
+            </div>
+            <div class="preview-content hidden" id="preview-content">
+              <img src="" alt="Avatar preview" id="avatar-preview">
+              <div class="preview-actions">
+                <button type="button" class="btn-action" id="btn-remove">Remove image</button>
+                <button type="button" class="btn-action" id="btn-change">Change image</button>
+              </div>
+            </div>
+          </div>
+          <div class="hint-message" id="avatar-hint" aria-live="polite">
+            <img src="./assets/images/icon-info.svg" alt="" aria-hidden="true" class="icon-info">
+            <span>Upload your photo (JPG or PNG, max size: 500KB).</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" required aria-describedby="fullname-error">
+          <div class="error-message" id="fullname-error" aria-live="polite"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required aria-describedby="email-error">
+          <div class="error-message" id="email-error" aria-live="polite"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="github">GitHub Username</label>
+          <input type="text" id="github" name="github" placeholder="@yourusername" required aria-describedby="github-error">
+          <div class="error-message" id="github-error" aria-live="polite"></div>
+        </div>
+
+        <button type="submit" class="btn-submit">Generate My Ticket</button>
+      </form>
+    </section>
+
+    <!-- Ticket Section -->
+    <section id="ticket-section" class="ticket-section hidden">
+      <div class="headlines">
+        <h1>Congrats, <span class="gradient-text" id="ticket-name-display"></span>!<br>Your ticket is ready.</h1>
+        <p>We've emailed your ticket to <span class="highlight-email" id="ticket-email-display"></span> and will send updates in the run up to the event.</p>
+      </div>
+
+      <div class="ticket-card">
+        <div class="ticket-content">
+          <div class="ticket-header">
+            <img src="./assets/images/logo-full.svg" alt="Coding Conf">
+            <p class="ticket-date">Jan 31, 2025 / Austin, TX</p>
+          </div>
+          
+          <div class="ticket-user">
+            <img src="" alt="" id="ticket-avatar">
+            <div class="user-info">
+              <h2 id="ticket-fullname"></h2>
+              <div class="github-handle">
+                <img src="./assets/images/icon-github.svg" alt="GitHub">
+                <span id="ticket-github"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ticket-number" id="ticket-number"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
