@@ -2,8 +2,8 @@
 
 ## Submission Details
 - **Solution title**: Conference Ticket Generator using Vanilla JS & Flexbox
-- **Repository URL**: [Add your repository URL here]
-- **Live site URL**: [Add your live site URL here]
+- **Repository URL**: (https://github.com/BLHDeveloper/ticket-generator.git)
+- **Live site URL**: (https://ticket-generator-gamma-orcin.vercel.app)
 - **Tags/Tools used**: Semantic HTML, CSS Custom Properties, Flexbox, Mobile-first, Vanilla JS
 
 This is a solution to the [Conference ticket generator challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/conference-ticket-generator-oq5gFIU12w). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
